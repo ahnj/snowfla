@@ -15,7 +15,7 @@ This site has no accounts, forms or advertising. We do not sell your personal in
 
 ## Analytics
 
-{{< when "cloudflareAnalyticsToken" >}}[Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/) counts visits without cookies. It is not loaded if your browser sends Global Privacy Control or Do Not Track.{{< /when >}}{{< when "cloudflareAnalyticsToken" "off" >}}No analytics are currently running.{{< /when >}}
+{{< when "cloudflareAnalyticsToken" >}}[Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/) counts visits without cookies. Cloudflare receives your IP address and browser details to do this. It is not loaded if your browser sends Global Privacy Control or Do Not Track. The legal basis is the legitimate interest in knowing whether the site is used.{{< /when >}}{{< when "cloudflareAnalyticsToken" "off" >}}No analytics are currently running.{{< /when >}}
 
 ## Content from other services
 

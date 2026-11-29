@@ -3,7 +3,7 @@
 	// Skip analytics for visitors who send Global Privacy Control or Do Not Track.
 	if (!navigator.globalPrivacyControl && navigator.doNotTrack !== "1") {
 		var s = document.createElement("script");
-		s.defer = true;
+		s.type = "module";
 		s.src = "https://static.cloudflareinsights.com/beacon.min.js";
 		s.setAttribute("data-cf-beacon", JSON.stringify({token: {{ . }}}));
 		document.head.appendChild(s);

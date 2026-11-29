@@ -43,5 +43,5 @@ enableRobotsTXT = true
   commentoEnable = false
 
   # Cloudflare Web Analytics (cookieless). Paste the site token to turn it on.
-  cloudflareAnalyticsToken = ""
+  cloudflareAnalyticsToken = "6ea00161360c42a9bf4dbb7313aa73e8"
 
