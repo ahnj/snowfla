@@ -11,3 +11,35 @@
     <a class="white-70" href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>; may appear cropped.
   </p>
 </footer>
+<script>
+	// Click-to-load videos and code samples: nothing is requested from YouTube or GitHub until the button is pressed.
+	document.querySelectorAll(".click-embed").forEach(function (box) {
+		var video = box.dataset.kind === "youtube";
+		var id = box.dataset.id;
+		var host = video ? "YouTube" : "GitHub";
+		box.innerHTML = '<p><button type="button"></button> <small>Loads from ' + host +
+			'. <a href="/privacy/">Privacy</a> &#183; <a>' + (video ? "Watch on YouTube" : "View on GitHub") + "</a></small></p>";
+		var button = box.querySelector("button");
+		button.textContent = video ? "▶ Play video" : "Show code sample";
+		box.querySelectorAll("a")[1].href = video ? "https://www.youtube.com/watch?v=" + id : "https://gist.github.com/" + id;
+		button.addEventListener("click", function () {
+			var f = document.createElement("iframe");
+			f.style.border = "0";
+			f.style.maxWidth = "100%";
+			if (video) {
+				f.title = "YouTube video";
+				f.width = 560;
+				f.height = 315;
+				f.allow = "autoplay; encrypted-media; fullscreen";
+				f.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1";
+			} else {
+				// The gist script uses document.write, so it runs inside its own frame.
+				f.title = "GitHub Gist";
+				f.style.width = "100%";
+				f.style.height = "28rem";
+				f.srcdoc = '<base target="_blank"><script src="https://gist.github.com/' + id + '.js"><\/script>';
+			}
+			box.replaceChildren(f);
+		});
+	});
+</script>

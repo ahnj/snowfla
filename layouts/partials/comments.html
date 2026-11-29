@@ -1,0 +1,18 @@
+<!-- Comments load only on request so GitHub and utterances get no data from ordinary page views. -->
+<p>
+	<button type="button" id="load-comments">Load comments</button>
+	<small>Loads content from utteranc.es and GitHub. <a href="/privacy/">Privacy</a></small>
+</p>
+<script>
+	document.getElementById("load-comments").addEventListener("click", function () {
+		var s = document.createElement("script");
+		s.src = "https://utteranc.es/client.js";
+		s.async = true;
+		s.crossOrigin = "anonymous";
+		s.setAttribute("repo", "ahnj/snowfla.utterances");
+		s.setAttribute("issue-term", "pathname");
+		s.setAttribute("label", "Comment");
+		s.setAttribute("theme", "github-light");
+		this.parentNode.replaceWith(s);
+	});
+</script>

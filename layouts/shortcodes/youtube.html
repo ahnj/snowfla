@@ -1,0 +1,3 @@
+{{- /* Overrides Hugo's built-in shortcode. An empty placeholder keeps button labels out of page excerpts;
+     the script in site-footer.html adds the button, and nothing is requested from YouTube until it is pressed. */ -}}
+<div class="click-embed" data-kind="youtube" data-id="{{ .Get 0 }}"></div>
