@@ -5,7 +5,7 @@ date: 2026-11-29
 featured_image: ''
 ---
 
-jimahn.com is a personal blog run by Jim Ahn, who is responsible for any personal data described here. Contact: [feedback@jimahn.com](mailto:feedback@jimahn.com).
+jimahn.com is a personal blog run by Jim Ahn, who is responsible for any personal data described here. Contact: [feedback@kdbfaq.com](mailto:feedback@kdbfaq.com).
 
 This site has no accounts, forms or advertising. We do not sell your personal information.
 
