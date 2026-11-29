@@ -1,0 +1,1 @@
+{{ $on := index .Page.Site.Params (lower (.Get 0)) }}{{ if eq (.Get 1) "off" }}{{ $on = not $on }}{{ end }}{{ if $on }}{{ .Inner | markdownify }}{{ end }}

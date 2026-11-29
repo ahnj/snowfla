@@ -10,7 +10,6 @@ enableemoji = true
 DefaultContentLanguage = "en"
 SectionPagesMenu = "main"
 Paginate = 10 # this is set low for demonstrating with dummy content. Set to a higher number
-googleAnalytics = "G-9985LGNZWS"
 enableRobotsTXT = true
 
 
@@ -42,4 +41,7 @@ enableRobotsTXT = true
   footerCopyright = ' &#183; <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">CC BY-NC-SA 4.0</a>'
 
   commentoEnable = false
+
+  # Cloudflare Web Analytics (cookieless). Paste the site token to turn it on.
+  cloudflareAnalyticsToken = ""
 
