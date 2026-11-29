@@ -1,0 +1,13 @@
+<footer class="{{ .Site.Params.background_color_class | default "bg-black" }} bottom-0 w-100 pa3" role="contentinfo">
+  <div class="flex justify-between">
+  <a class="f4 fw4 hover-white no-underline white-70 dn dib-ns pv2 ph3" href="{{ .Site.BaseURL }}" >
+    &copy; {{ with .Site.Copyright | default .Site.Title }} {{ . | safeHTML }} {{ now.Format "2006"}} {{ end }}
+  </a>
+    <div>{{ partial "social-follow.html" . }}</div>
+  </div>
+  <p class="f6 white-70 ph3 mb0">
+    <a class="white-70" href="{{ "privacy/" | absURL }}">Privacy</a> &#183;
+    Owl header photo: <a class="white-70" href="https://commons.wikimedia.org/wiki/File:Bubo_scandiacus_male_Muskegon.jpg">&#8220;Bubo scandiacus male Muskegon&#8221;</a> by Bill Bouton,
+    <a class="white-70" href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>; may appear cropped.
+  </p>
+</footer>
